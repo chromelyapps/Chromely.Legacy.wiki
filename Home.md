@@ -1,5 +1,9 @@
 <p align="center"><img src="https://github.com/chromelyapps/Chromely/blob/master/nugets/chromely.ico?raw=true" /></p>
-<h1 align="center">Chromely Wiki</h1>
+<h1 align="center">Legacy Chromely Wiki</h1>
+
+<p align="center"><strong>This documentation is no longer maintained, links might be broken.</strong></p>
+
+***
 
 Chromely is a lightweight alternative to <a href="https://github.com/ElectronNET/Electron.NET">Electron.NET</a>, <a href="https://github.com/electron/electron">Electron</a> for .NET/.NET Core developers.
 
