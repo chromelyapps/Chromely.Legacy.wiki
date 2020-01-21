@@ -21,6 +21,7 @@ Note: This description is for 64-bit. The guide will also work for 32-bit - the 
     | Chromely.CefGlue| Chromely.Unofficial.CefGlue.NetStd | Required Cef Binary |
     | :---         | :---         | :--- |
     | 4.0.70.* | 70.0.3538.102 | 3.3538.1852.gcb937fc |
+    | 5.0.77.* | 78.0.3904.108 | 77.1.14%2Bg4fb61d2%2Bchromium-77.0.3865.120 |
 
 2.  * Copy all **files and folders** from /Release to the appropriate bin folder - where the project exe file is 
       located.
