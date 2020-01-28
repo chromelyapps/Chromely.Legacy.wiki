@@ -15,7 +15,7 @@ var config = ChromelyConfiguration
 
 Configuring Frameless Window
 ---
-By default a frameless window is draggable and resizable. To change these options, developers need to register a custom [IFramelessOptions](https://github.com/chromelyapps/Chromely/blob/master/src/Chromely.Core/Host/IFramelessOptions.cs).
+By default a frameless window is draggable and resizable. To change these options, developers need to register a custom [IFramelessOptions](https://github.com/chromelyapps/Chromely.Legacy/blob/master/src/Chromely.Core/Host/IFramelessOptions.cs).
 ```csharp                
 var config = ChromelyConfiguration
                .Create()
@@ -38,7 +38,7 @@ Frameless Options
 
 Draggable Region 
 ---
-![](https://github.com/chromelyapps/Chromely/blob/master/Screenshots/drag_region.png)
+![](https://github.com/chromelyapps/Chromely.Legacy/blob/master/Screenshots/drag_region.png)
 
 Limitations
 ---
@@ -48,7 +48,7 @@ Limitations
 
 Sample Windows 10 Titlebar Style
 ---
-A demo of Windows 10 frameless titlebar style can be found at [Frameless Windows Demo](https://github.com/chromelyapps/demo-projects/tree/master/regular-chromely/frameless_draggable_command). 
+A demo of Windows 10 frameless titlebar style can be found at [Frameless Windows Demo](https://github.com/chromelyapps/Chromely.Legacy/tree/master/Demos/regular-chromely/frameless_draggable_command). 
 
 
 
